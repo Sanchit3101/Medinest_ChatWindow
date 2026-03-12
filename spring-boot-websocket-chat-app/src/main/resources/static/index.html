@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+    <title>MediNest Chat</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    <link rel="stylesheet" href="/css/main.css" />
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <div class="site-title">
+            <h1>MediNest</h1>
+            <p>Your Personal Health Companion</p>
+        </div>
+        <div class="header-socials">
+            <a href="https://github.com/Sanchit3101" target="_blank" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/sanchit-sen/" target="_blank" aria-label="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+        </div>
+    </div>
+</header>
+
+<main>
+    <div class="two-panel">
+
+        <!-- LEFT PANEL -->
+        <div class="panel-left">
+            <h2>Enter Chatroom</h2>
+            <p class="subtitle">Type your username to start chatting</p>
+            <form id="usernameForm" name="usernameForm">
+                <input type="text" id="name" placeholder="Username" autocomplete="off" class="form-control" />
+                <button type="submit" class="btn-join username-submit">Start Chatting</button>
+            </form>
+            <p id="join-status"></p>
+        </div>
+
+        <!-- RIGHT PANEL -->
+        <div class="panel-right">
+            <div class="chat-container">
+                <div class="chat-header">
+                    <h2>Chat Window</h2>
+                </div>
+                <div class="connecting">Connecting...</div>
+                <ul id="messageArea"></ul>
+                <form id="messageForm" name="messageForm">
+                    <div class="input-group">
+                        <input type="text" id="message" placeholder="Type a message..." autocomplete="off" class="form-control"/>
+                        <button type="submit" class="btn-send">Send</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+    </div>
+</main>
+
+<footer>
+    &copy; 2025 MediNest. All rights reserved.
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/sockjs-client@1.6.1/dist/sockjs.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/stomp.js/2.3.3/stomp.min.js"></script>
+<script src="/js/main.js"></script>
+</body>
+</html>
